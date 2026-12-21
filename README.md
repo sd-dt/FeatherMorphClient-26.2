@@ -79,4 +79,4 @@ cd FeatherMorphClient-26.2
 
 ### 许可
 
-[MIT](./LICENSE)，沿用上游许可；再分发时请保留原作者署名与许可证全文。
+[MIT-NC](./LICENSE)（MIT + No Claude）；再分发时请保留原作者署名与许可证全文。
